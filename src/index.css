@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Inter:wght@400;700&family=JetBrains+Mono&display=swap');
+
+@theme {
+  --font-sans: "Permanent Marker", cursive;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-graffiti: "Permanent Marker", cursive;
+
+  --color-brand-orange: #ff6600;
+  --color-brand-gray-light: #d1d5db;
+  --color-brand-gray-dark: #374151;
+  --color-brand-gray-deep: #1f2937;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-gray-deep text-brand-gray-light min-h-screen font-sans;
+    background-image: 
+      radial-gradient(circle at 2px 2px, rgba(255,102,0,0.05) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans uppercase tracking-tight;
+  }
+}
+
+/* Camouflage Background Pattern - Gray & Orange Version */
+.bg-camouflage {
+  background-color: #1f2937;
+  background-image: 
+    radial-gradient(ellipse at 30% 20%, #374151 20%, transparent 40%),
+    radial-gradient(ellipse at 70% 60%, #4b5563 25%, transparent 45%),
+    radial-gradient(ellipse at 20% 80%, #111827 30%, transparent 50%),
+    radial-gradient(ellipse at 80% 10%, #ff660011 15%, transparent 35%);
+  background-attachment: fixed;
+}
+
+.grunge-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.1;
+  background-image: url('https://www.transparenttextures.com/patterns/asfalt-dark.png');
+  z-index: 50;
+}
+
+.neon-text-orange {
+  text-shadow: 0 0 5px #ff6600, 0 0 10px #ff6600;
+}
+
+.neon-border-orange {
+  box-shadow: 0 0 5px #ff6600, inset 0 0 5px #ff6600;
+  border: 2px solid #ff6600;
+}
